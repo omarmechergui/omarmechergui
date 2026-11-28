@@ -90,6 +90,7 @@ A project associated with OFFSCRIPT, a community focused on cybersecurity, web d
 
 - **GitHub:** [@omarmechergui](https://github.com/omarmechergui)
 - **LinkedIn:** [Omar Mechergui](https://www.linkedin.com/in/omar-mechergui-6975382b9/)
+- **Phone:** +216 27 442 649
 
 ---
 
